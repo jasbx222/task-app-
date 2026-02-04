@@ -1,30 +1,29 @@
-## Simple Vue Task Management Project
+# ✅ Task App - Vue.js
 
-This is a **simple task management app** built with **Vue 3** and **Vite**.  
-You can add tasks, mark them as complete, delete them, and filter by status.
+تطبيق إدارة مهام (To-Do / Task Manager) مبني باستخدام **Vue.js** لمساعدة المستخدمين على تنظيم مهامهم اليومية بسهولة وبواجهة بسيطة وسريعة.
 
-### How to run
+---
 
-- **Install dependencies** (only once):
-  - `npm install`
+## 📌 المميزات (Features)
 
-- **Start dev server**:
-  - `npm run dev`
-  - Open the URL shown in the terminal (usually `http://localhost:5173`).
+- ➕ إضافة مهام جديدة
+- ✏️ تعديل المهام
+- ✅ تحديد المهمة كمكتملة
+- ❌ حذف المهام
+- 🔍 فلترة المهام (الكل / المكتملة / غير المكتملة)
+- 💾 حفظ البيانات في LocalStorage
+- ⚡ واجهة سريعة ومتجاوبة (Responsive)
+- 🎨 تصميم بسيط وحديث
 
-- **Build for production** (optional):
-  - `npm run build`
-  - Preview build: `npm run preview`
+---
 
-### Features
+## 🛠️ التقنيات المستخدمة (Tech Stack)
 
-- **Add tasks** with a title and optional description.
-- **Mark tasks as completed / not completed**.
-- **Delete tasks**.
-- **Filter by status**: all, active, completed.
-- Simple, modern UI using plain CSS.
+- Vue.js 3
+- Vite
+- JavaScript (ES6+)
+- CSS  
 
-### Tech stack
 
-- **Vue 3** (Composition API, SFCs).
-- **Vite** for dev server and build.
+---
+
